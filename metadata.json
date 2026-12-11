@@ -1,0 +1,6 @@
+{
+  "name": "แหล่งรวมลิงค์ติว A-Level สังคมศึกษา by ครูเด่นชัย ชายทวีป",
+  "description": "ศูนย์รวมลิงค์ติว A-Level สังคมศึกษา (สาระศาสนาฯ และเศรษฐศาสตร์) โดย ครูเด่นชัย ชายทวีป โรงเรียนหนองขุนศรีวิทยา สังกัด สพม.สุรินทร์",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
